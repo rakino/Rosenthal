@@ -70,7 +70,7 @@ website owners block unwanted AI crawlers from accessing their sites.")
   (package
     (inherit caddy)
     (name "caddy-dolly")
-    (version "2026.10.23")
+    (version "2026.12.03")
     (source (origin
               (method git-fetch)
               (uri (git-reference
@@ -79,14 +79,14 @@ website owners block unwanted AI crawlers from accessing their sites.")
               (file-name (git-file-name name version))
               (sha256
                (base32
-                "1amgxdy9598jpm1zkp7yvrxhj3zyzlc8rzp64mivlhhv58gmnfmz"))))
+                "1348g60fcyzjkbb61pw0rg4xmyydpbdx7bnij6hnpa0wlv1bjq4z"))))
     (build-system go-vendored-build-system)
     (arguments
      (substitute-keyword-arguments arguments
        ((#:go _ #f) go-1.27)
        ((#:import-path _ #f) ".")
        ((#:vendor-hash _ #f)
-        (base32 "1k45xgbay9fyahh7ng8y6n58m9nnv2wyjqwzyjf3via08mlh1cjm"))))
+        (base32 "0xkh4gdw3qadag3gbw4l674p5knvarmkx51365m25cfg2fv5kawf"))))
     (native-inputs '())
     (inputs '())
     (propagated-inputs '())
