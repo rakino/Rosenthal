@@ -145,7 +145,7 @@ Supports measured and/or verified boot environments.")
 (define-public ukify
   (package
     (name "ukify")
-    (version "262.1")
+    (version "262.2")
     (source (origin
               (method git-fetch)
               (uri (git-reference
@@ -154,7 +154,7 @@ Supports measured and/or verified boot environments.")
               (file-name (git-file-name name version))
               (sha256
                (base32
-                "1v2i19b9iq83q9krhy69wn59xdianql69gyblx9ljxr37x0phkq4"))))
+                "1a5n1h3pkha5id2mdpl8b07dggrga4zvm6w4yw30xdv63mmgplh4"))))
     (build-system pyproject-build-system)
     (arguments
      (list #:phases
