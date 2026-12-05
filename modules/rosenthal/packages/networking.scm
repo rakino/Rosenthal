@@ -216,7 +216,7 @@ a SOCKS5 proxy.")
 (define-public tailscale
   (package
     (name "tailscale")
-    (version "1.104.2")
+    (version "1.104.6")
     (source (origin
               (method git-fetch)
               (uri (git-reference
@@ -225,7 +225,7 @@ a SOCKS5 proxy.")
               (file-name (git-file-name name version))
               (sha256
                (base32
-                "1gc9n452qgzv30wca73gjyrcxizrblhndk29147zazxhjha0vjdw"))
+                "1ys6mgbc622vx9ddg3pgjcligpmcdq6syxwa25p99734b76f4pd0"))
               (patches
                (rosenthal-patches
                 "tailscale-set-guix-system-PATH-for-SSH.patch"))
@@ -239,7 +239,7 @@ a SOCKS5 proxy.")
     (arguments
      (list
       #:go go-1.27
-      #:vendor-hash (base32 "1vimwbhaddc52nvp4akrz548z47r6iw7x9f3zjbcsrqaqi5q66sp")
+      #:vendor-hash (base32 "084cmr6irkspxqvh3bpgjwjhqqgk6kj42pjf0j61rl8glpkjd790")
       #:tests? (not (%current-target-system)) ;TODO: Run test suite.
       #:install-source? #f
       #:build-flags
