@@ -24,7 +24,7 @@
 (define-public cloudflared
   (package
     (name "cloudflared")
-    (version "2026.10.3")
+    (version "2026.10.7")
     (source (origin
               (method git-fetch)
               (uri (git-reference
@@ -33,11 +33,11 @@
               (file-name (git-file-name name version))
               (sha256
                (base32
-                "1f5hvvzwkwa2idchpds4492byf9qph0all3qakwy9d68f688qlwk"))))
+                "1nyihh0z4l81w60phmlv0pqsjw29pr2v2f8byc9qasqs4qy9q8db"))))
     (build-system go-vendored-build-system)
     (arguments
      (list #:go go-1.27
-           #:vendor-hash (base32 "13abls96kzzw813i09r04agbriv0608cz66c9rsi53xl95fcp91a")
+           #:vendor-hash (base32 "0dqgcmrlbd0c5mi0msgb6iz6nkrhasdh0gnmifn9l8fnwqis87va")
            #:install-source? #f
            #:import-path "./cmd/cloudflared"
            #:build-flags
