@@ -237,7 +237,7 @@ eBooks.")
 (define-public navidrome-bin
   (package
     (name "navidrome-bin")
-    (version "0.64.2")
+    (version "0.65.0")
     (source (origin
               (method url-fetch)
               (uri (string-append
@@ -245,7 +245,7 @@ eBooks.")
                     version "/navidrome_" version "_linux_amd64.tar.gz"))
               (sha256
                (base32
-                "0gn5sbx6q1jwz68jm0mkjp3n4sc5rv34vhhbqp16g1l10z8pzn7x"))))
+                "1s53wy7ccm43nhp8hkzkafdm9b2ja7ncnampwal4471hmafm1817"))))
     (build-system gnu-build-system)
     (arguments
      (list #:tests? (not (%current-target-system))
