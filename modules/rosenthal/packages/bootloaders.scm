@@ -102,7 +102,7 @@ the reference implementation for the Limine boot protocol.")
 (define-public systemd-stub
   (package
     (name "systemd-stub")
-    (version "262.1")
+    (version "262.2")
     (source (origin
               (method git-fetch)
               (uri (git-reference
@@ -111,7 +111,7 @@ the reference implementation for the Limine boot protocol.")
               (file-name (git-file-name "name" version))
               (sha256
                (base32
-                "1v2i19b9iq83q9krhy69wn59xdianql69gyblx9ljxr37x0phkq4"))))
+                "1a5n1h3pkha5id2mdpl8b07dggrga4zvm6w4yw30xdv63mmgplh4"))))
     (build-system meson-build-system)
     (arguments
      (list #:tests? #f
