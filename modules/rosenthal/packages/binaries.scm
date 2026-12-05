@@ -544,7 +544,7 @@ multi-tenant, long-term storage for Prometheus.")
 (define-public loki-bin
   (package
     (name "loki-bin")
-    (version "3.7.9")
+    (version "3.7.11")
     (source (origin
               (method url-fetch)
               (uri (string-append
@@ -552,7 +552,7 @@ multi-tenant, long-term storage for Prometheus.")
                     version "/loki-linux-amd64.zip"))
               (sha256
                (base32
-                "1pc15vwi3d9knx3kjix9mv99n5hbj8h6dir71ibb6cz7ikigm98p"))))
+                "0ydgjphmqy2ihf1ff7la254si270g82kpazaq8j1yz1s40h3q1l5"))))
     (build-system copy-build-system)
     (arguments
      (list #:install-plan
