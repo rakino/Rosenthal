@@ -41,7 +41,7 @@
 (define-public cloudflare-warp-bin
   (package
     (name "cloudflare-warp-bin")
-    (version "2026.8.2115.0")
+    (version "2026.9.3927.0")
     (source (origin
               (method url-fetch)
               (uri (string-append "https://pkg.cloudflareclient.com"
@@ -49,7 +49,7 @@
                                   "cloudflare-warp_" version "_amd64.deb"))
               (sha256
                (base32
-                "1haml4d32ddsryhzinf84h20gcw3y6hb1bzyik0q16vvxg6gqrwn"))))
+                "12hfq9yxa9igjif42anxwf3vaf7c518wahkzj87fl6jyf65xn89g"))))
     (build-system gnu-build-system)
     (arguments
      (list
