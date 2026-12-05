@@ -65,7 +65,7 @@ users.")
 (define-public mautrix-telegram
   (package
     (name "mautrix-telegram")
-    (version "0.2610.0")
+    (version "0.2611.0")
     (source (origin
               (method git-fetch)
               (uri (git-reference
@@ -74,12 +74,12 @@ users.")
               (file-name (git-file-name name version))
               (sha256
                (base32
-                "1vcb2s3gjmy2zgzn0mqhwf7q64fxnwkk2rwgpzzdm125vamfv0fs"))))
+                "19r2z4h5p6q86jskszdq4i4nwfg4ww94xk9i0qfbpqx11j6xyy6g"))))
     (build-system go-vendored-build-system)
     (arguments
      (list #:go go-1.27
            #:vendor-hash
-           (base32 "0pam76235zni6xpxmxmaddwhbw8fpcb9idlkmsvs085df0kfbf95")
+           (base32 "05rl044xci0hlcijrsm7zbvc6brhy332fpw59kzsdjz03rfx6avg")
            #:install-source? #f
            #:import-path "./cmd/mautrix-telegram"
            #:phases
