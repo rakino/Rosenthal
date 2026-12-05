@@ -117,7 +117,7 @@ bypass network restrictions." )
 (define-public sing-box
   (package
     (name "sing-box")
-    (version "1.14.3")
+    (version "1.14.7")
     (source (origin
               (method git-fetch)
               (uri (git-reference
@@ -126,12 +126,12 @@ bypass network restrictions." )
               (file-name (git-file-name name version))
               (sha256
                (base32
-                "0qysb5c9z8n9dzzvxna9f3pdms88n6rhvjkl94c66almb20pjbqb"))))
+                "0g2pxaxb39dyfjigidqglvnzxpmp154c7k99pmvjkz1d5yr8l9vz"))))
     (build-system go-vendored-build-system)
     (arguments
      (list
       #:go go-1.27
-      #:vendor-hash (base32 "0dxmrd6arnhq099valg02wzpni2lb3r61yy8haq3y23299lvhry1")
+      #:vendor-hash (base32 "1akyjq3hk4igcrflq9ydzdncizvq0ckgkn2y0fd4p08rqxxgvq3l")
       #:install-source? #f
       #:import-path "./cmd/sing-box"
       #:build-flags
