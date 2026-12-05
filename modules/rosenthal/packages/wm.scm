@@ -39,7 +39,7 @@
 (define-public noctalia-greeter
   (package
     (name "noctalia-greeter")
-    (version "1.7.0")
+    (version "1.7.2")
     (source (origin
               (method git-fetch)
               (uri (git-reference
@@ -48,7 +48,7 @@
               (file-name (git-file-name name version))
               (sha256
                (base32
-                "1wsrmjh8mmnbsfsspn0hvpd6di9mlm20qiigxcniq5s6za74ic90"))))
+                "04rbq6ld830grz5i3r7sr40fnh36ml6wf9vqpmxic1akwa9zff8y"))))
     (build-system meson-build-system)
     (arguments
      (list #:build-type "release"
@@ -61,7 +61,10 @@
                      (("\\bstb/stb_") "stb_"))
                    ;; Reproducibility.
                    (substitute* "meson.build"
-                     (("'-march=native', '-mtune=native',") "")))))))
+                     (("'-march=native', '-mtune=native',") ""))
+                   ;; Patch build-time references.
+                   (substitute* "tests/greeter_login_flow_test.py"
+                     (("/bin/sh") (which "sh"))))))))
     (native-inputs (list pkg-config wayland))
     (inputs
      (list cairo
