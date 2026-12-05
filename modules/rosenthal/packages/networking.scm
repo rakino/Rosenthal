@@ -69,7 +69,7 @@ origin can remain as closed as possible.")
 (define-public mihomo
   (package
     (name "mihomo")
-    (version "1.19.33")
+    (version "1.19.34")
     (source (origin
               (method git-fetch)
               (uri (git-reference
@@ -78,12 +78,12 @@ origin can remain as closed as possible.")
               (file-name (git-file-name name version))
               (sha256
                (base32
-                "0ji0yrv0slsjafir6058dmb5c8h0gr4x84z2r3v3vlbdc78qjqrv"))))
+                "1aisnsbc6jr4fd913pwzhcb9mxnqcfwwrfd6m4zzlzhxkbwnbiz6"))))
     (build-system go-vendored-build-system)
     (arguments
      (list
       #:go go-1.27
-      #:vendor-hash (base32 "08krx6f9k0n6y9g0ki2djr9qqqy5nx9dh0x2vbx0xf52kp52myf0")
+      #:vendor-hash (base32 "1cpw11jrmxilqs6zrb3qdkqrnndrk33b6v0q4g3mrbpj8dfmdmyv")
       #:tests? (not (%current-target-system)) ;TODO: Run test suite.
       #:install-source? #f
       #:build-flags
