@@ -36,7 +36,7 @@
 (define-public ai-robots-txt
   (package
     (name "ai-robots-txt")
-    (version "2.1")
+    (version "2.2")
     (source (origin
               (method git-fetch)
               (uri (git-reference
@@ -45,7 +45,7 @@
               (file-name (git-file-name name version))
               (sha256
                (base32
-                "1vfayd064mhksqyzak2qy08ydgqwfnf4jamzq25qlzqfi5fji9k4"))
+                "0ssi8zkl17nwbs03drc9pv9zakpid91yrl91v57s290ldjn7bnz5"))
               (modules '((guix build utils)))
               (snippet '(delete-file-recursively "code"))))
     (build-system copy-build-system)
