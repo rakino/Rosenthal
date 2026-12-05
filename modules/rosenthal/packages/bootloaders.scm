@@ -39,7 +39,7 @@
 (define-public limine
   (package
     (name "limine")
-    (version "12.9.4")
+    (version "12.11.3")
     (source (origin
               (method url-fetch)
               (uri (string-append
@@ -47,7 +47,7 @@
                     "/download/v" version "/limine-" version ".tar.xz"))
               (sha256
                (base32
-                "1hzl8701h26cadq004jvv55yb2q2ydnd09zxbpghk3c1xiin8mqb"))))
+                "1wsjv099nf8hg5irlhj71pxin7c5skpgvkplgrnh1mcwsj10m4ay"))))
     (build-system gnu-build-system)
     (arguments
      (list #:tests? #f
