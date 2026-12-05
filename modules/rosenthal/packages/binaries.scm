@@ -189,7 +189,7 @@ the most niche uses.")
 (define-public komga-bin
   (package
    (name "komga-bin")
-   (version "1.29.1")
+   (version "1.30.2")
    (source (origin
              (method url-fetch)
              (uri (string-append
@@ -197,7 +197,7 @@ the most niche uses.")
                    "/komga-" version ".jar"))
              (sha256
               (base32
-               "0d58dvcmbddw2sbymbz2xm73iv9pnzngkzvm4dy123bdxkhzmjp9"))))
+               "0fx40hzbzgpsalwf48yxaa7cpkjkg07pca46pwcv6zl4n1l68wx5"))))
    (build-system copy-build-system)
    (arguments
     (list #:install-plan
