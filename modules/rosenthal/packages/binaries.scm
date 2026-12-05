@@ -452,7 +452,7 @@ metrics no matter where they are stored.")
 (define-public prometheus-bin
   (package
     (name "prometheus-bin")
-    (version "3.15.1")
+    (version "3.16.0")
     (source (origin
               (method url-fetch)
               (uri (string-append "https://github.com/prometheus/prometheus"
@@ -460,7 +460,7 @@ metrics no matter where they are stored.")
                                   "/prometheus-" version ".linux-amd64.tar.gz"))
               (sha256
                (base32
-                "113sv7sdarm67g7fgl8zlxl588mn5z77ds1npzmyznca6a2nhwka"))))
+                "0d0gdsfl9yvn1hs2vz68zxdjhdz6ngajy1kzzzhh4b1a8w4p0wk8"))))
     (build-system gnu-build-system)
     (arguments
      (list #:tests? (not (%current-target-system))
