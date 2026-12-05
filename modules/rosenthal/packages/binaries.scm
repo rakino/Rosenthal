@@ -365,7 +365,7 @@ coding statistics.")
 (define-public wakatime-cli-bin
   (package
     (name "wakatime-cli-bin")
-    (version "2.27.13")
+    (version "2.28.4")
     (source (origin
               (method url-fetch)
               (uri (string-append "https://github.com/wakatime/wakatime-cli"
@@ -373,7 +373,7 @@ coding statistics.")
                                   "/wakatime-cli-linux-amd64.zip"))
               (sha256
                (base32
-                "12v7cm406vd8f01k8fzpcb68inm1zzlyq9v91n8pn1pfypagdbw9"))))
+                "0i83azdzxlmbvm8ffqzs3z3dkpmq474pis8fv6z0xjv097yakpz1"))))
     (build-system gnu-build-system)
     (arguments
      (list #:tests? (not (%current-target-system))
