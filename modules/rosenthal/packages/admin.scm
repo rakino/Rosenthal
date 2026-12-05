@@ -24,7 +24,7 @@
 (define-public dinit
   (package
     (name "dinit")
-    (version "0.22.1")
+    (version "0.23.0")
     (source
      (origin
        (method git-fetch)
@@ -33,7 +33,7 @@
              (commit (string-append "v" version))))
        (file-name (git-file-name name version))
        (sha256
-        (base32 "009y71cyrwr5l5a28jfir5iyh54snd1jfv52gs2c1qfzinvdv1v2"))))
+        (base32 "0dni69n4115g5d4kjrpx3krgzmclpy5mzs0kms01x9ifzp5kw4yh"))))
     (build-system gnu-build-system)
     (arguments
      (list #:configure-flags
