@@ -578,7 +578,7 @@ rather a set of labels for each log stream.")
   (package
     (inherit %binary-source)
     (name "alloy")
-    (version "1.21.2")
+    (version "1.22.0")
     (source (origin
               (method url-fetch)
               (uri (string-append
@@ -586,7 +586,7 @@ rather a set of labels for each log stream.")
                     version "/alloy-linux-amd64.zip"))
               (sha256
                (base32
-                "1kq4gz8aza3gwvzkgnw00rclsphlnkcsqwq14n2724j00rmb9b8y"))))))
+                "1ybn64yg57bla7wny2bxa1dcgbx6ham770kccgynz6wcn7z7glb2"))))))
 
 (define-public %alloy-source-aarch64-linux
   (package
