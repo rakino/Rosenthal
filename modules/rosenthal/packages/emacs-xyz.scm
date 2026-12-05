@@ -186,7 +186,7 @@ and it's subcommands.")
 (define-public emacs-tramp-rpc
   (package
     (name "emacs-tramp-rpc")
-    (version "0.15.0")
+    (version "0.17.0")
     (source (origin
               (method git-fetch)
               (uri (git-reference
@@ -195,7 +195,7 @@ and it's subcommands.")
               (file-name (git-file-name name version))
               (sha256
                (base32
-                "168v9hfawrb496da3mhy1a4pignbfa5109q3x5rlk7pjaf1z7836"))))
+                "13bjnazn2mgvw4pywkxz2m2lld7ga2i3f88srpdsr23mb1bbxfxa"))))
     (build-system emacs-build-system)
     (arguments
      (list #:lisp-directory "lisp"
